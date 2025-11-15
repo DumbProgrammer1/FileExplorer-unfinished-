@@ -1,0 +1,17 @@
+C:\Users\Banana\source\repos\FileExplorer\FileExplorer\bin\Debug\net8.0\FileExplorer.exe
+C:\Users\Banana\source\repos\FileExplorer\FileExplorer\bin\Debug\net8.0\FileExplorer.deps.json
+C:\Users\Banana\source\repos\FileExplorer\FileExplorer\bin\Debug\net8.0\FileExplorer.runtimeconfig.json
+C:\Users\Banana\source\repos\FileExplorer\FileExplorer\bin\Debug\net8.0\FileExplorer.dll
+C:\Users\Banana\source\repos\FileExplorer\FileExplorer\bin\Debug\net8.0\FileExplorer.pdb
+C:\Users\Banana\source\repos\FileExplorer\FileExplorer\bin\Debug\net8.0\Colorful.Console.dll
+C:\Users\Banana\source\repos\FileExplorer\FileExplorer\obj\Debug\net8.0\FileExplorer.csproj.AssemblyReference.cache
+C:\Users\Banana\source\repos\FileExplorer\FileExplorer\obj\Debug\net8.0\FileExplorer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Banana\source\repos\FileExplorer\FileExplorer\obj\Debug\net8.0\FileExplorer.AssemblyInfoInputs.cache
+C:\Users\Banana\source\repos\FileExplorer\FileExplorer\obj\Debug\net8.0\FileExplorer.AssemblyInfo.cs
+C:\Users\Banana\source\repos\FileExplorer\FileExplorer\obj\Debug\net8.0\FileExplorer.csproj.CoreCompileInputs.cache
+C:\Users\Banana\source\repos\FileExplorer\FileExplorer\obj\Debug\net8.0\FileExpl.144F8D05.Up2Date
+C:\Users\Banana\source\repos\FileExplorer\FileExplorer\obj\Debug\net8.0\FileExplorer.dll
+C:\Users\Banana\source\repos\FileExplorer\FileExplorer\obj\Debug\net8.0\refint\FileExplorer.dll
+C:\Users\Banana\source\repos\FileExplorer\FileExplorer\obj\Debug\net8.0\FileExplorer.pdb
+C:\Users\Banana\source\repos\FileExplorer\FileExplorer\obj\Debug\net8.0\FileExplorer.genruntimeconfig.cache
+C:\Users\Banana\source\repos\FileExplorer\FileExplorer\obj\Debug\net8.0\ref\FileExplorer.dll
